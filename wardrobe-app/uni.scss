@@ -1,0 +1,42 @@
+/* uni.scss */
+/* 主题色变量 */
+$brand-color: #6C5CE7;
+$brand-color-light: #A29BFE;
+$brand-color-dark: #5541D6;
+
+/* 功能色 */
+$success-color: #00B894;
+$warning-color: #FDCB6E;
+$error-color: #E17055;
+$info-color: #74B9FF;
+
+/* 文字颜色 */
+$text-primary: #2D3436;
+$text-secondary: #636E72;
+$text-placeholder: #B2BEC3;
+$text-white: #FFFFFF;
+
+/* 背景色 */
+$bg-primary: #F5F6FA;
+$bg-white: #FFFFFF;
+$bg-card: #FFFFFF;
+$bg-gradient: linear-gradient(135deg, #6C5CE7, #A29BFE);
+
+/* 边框 */
+$border-color: #E8E8ED;
+$border-radius-sm: 8rpx;
+$border-radius: 16rpx;
+$border-radius-lg: 24rpx;
+$border-radius-round: 999rpx;
+
+/* 阴影 */
+$shadow-sm: 0 2rpx 12rpx rgba(0, 0, 0, 0.05);
+$shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8rpx 30rpx rgba(0, 0, 0, 0.12);
+
+/* 间距 */
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;

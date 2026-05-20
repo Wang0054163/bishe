@@ -1,0 +1,44 @@
+# ==================== OS ====================
+Thumbs.db
+.DS_Store
+
+# ==================== IDEs ====================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+bin/
+
+# ==================== Node / NPM ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==================== uni-app / HBuilderX ====================
+unpackage/
+.claude/
+
+# ==================== Maven / Java ====================
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/
+.metadata/
+dependency-reduced-pom.xml
+
+# ==================== User Uploads & Logs ====================
+upload/
+logs/
+*.log
+
+# ==================== Sensitive / Local Configs ====================
+application-dev.yml
+application-prod.yml
+application-local.yml
